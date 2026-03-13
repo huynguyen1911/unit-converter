@@ -1,0 +1,118 @@
+body {
+    margin: 0;
+    font-family: "Inter", sans-serif;
+    background: black;
+    color: #ffffff;
+}
+
+#container {
+    width: 500px;
+    min-height: 650px;
+    background: #1F2937;
+    margin: 50px auto;
+    padding-bottom: 25px;
+    text-align: center;
+}
+
+#header-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    background: #6943FF;
+    text-align: center;
+    width: 500px;
+    height: 200px;
+}
+
+h2 {
+    margin: 0;
+}
+
+input {
+    width: 116px;
+    height: 82px;
+    border-radius: 5px;
+    border: 1px solid #B295FF;
+    text-align: center;
+    font-size: 45px;
+    font-weight: bold;  
+    background: #6943FF;
+    color: #ffffff;
+    transition: box-shadow 0.2s ease;
+}
+
+input:hover {
+    box-shadow: translateY(-1px);
+}
+
+input:focus {
+    outline: none;
+    border-color: #d7c4ff;
+    box-shadow: 0 0 0 4px rgba(178, 149, 255, 0.45);
+}
+
+button {
+    height: 42px;
+    width: 117px;
+    border-radius: 5px;
+    border: none;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.18s ease;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+button:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.03);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.28);
+}
+
+button:active {
+    transform: translateY(0);
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.22);
+}
+
+button:focus-visible {
+    outline: none;
+    box-shadow:
+        0 0 0 4px rgba(203, 213, 225, 0.35),
+        0 8px 18px rgba(0, 0, 0, 0.28);
+}
+
+#conversion-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    width: 450px;
+    gap: 20px;
+    padding-top: 25px;
+    margin: 50px auto;
+}
+
+.conversion {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    width: 450px;
+    background: #273549;
+    border-radius: 4px;
+    text-align: center;
+}
+
+h4 {
+    margin-top: 20px;
+    margin-bottom: 0;
+    color: #CCC1FF;
+}
+
+p {
+    font-size: 14px;
+}
+
+.dotted-border {
+    border: 1px dotted #000000;
+}
